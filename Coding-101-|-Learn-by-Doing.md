@@ -6,4 +6,4 @@ To do this, we created a back-end to create and match questions and the right re
 
 Your assignment, should you choose to accept it, will be to learn front-end development by creating the front-end part of this app, following a list of tasks which have been designed to help you learn by doing.
 
-[Access the task list](https://github.com/devcenter-square/coding101/projects/2)
+[Access the list of tasks](https://github.com/devcenter-square/coding101/projects/2)
