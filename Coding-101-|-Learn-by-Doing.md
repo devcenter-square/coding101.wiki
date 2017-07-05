@@ -2,7 +2,7 @@ Everyone wants to code, but not everyone knows how to. The gap between the peopl
 
 Learning should not be hard, and to make the process easier, we are creating an app to act as a guide.
 
-The app works by asking questions, and using the answers it gets, it creates a customized learning path, which is optimized specifically for that user. 
+The app works by asking questions, and using the answers it gets, it creates a customized learning path, with resources which are optimized specifically for that user. 
 
 To do this, we created a back-end to create and match questions and the right resources to different types of users. Now we want to create a front-end to talk to and guide the user to these resources.
 
