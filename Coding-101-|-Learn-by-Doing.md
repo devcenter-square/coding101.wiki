@@ -1,4 +1,4 @@
-Everyone wants to code, but not everyone knows how to. The gap between the people who know and those who do not is ever increasing, and anyone trying to learn how to, is met with a vast amount of resources and information to sort through. Learning should not be hard, and to make the process easier, we are creating an app to act as a guide.
+Everyone wants to code, but not everyone knows how to. The gap between the people who know and those who do not is ever increasing. Anyone trying to learn how to, is met with a vast amount of resources and information to sort through. Learning should not be hard, and to make the process easier, we are creating an app to act as a guide.
 
 The app works by asking questions, and using the answers it gets, it creates a customized learning path, which is optimized specifically for that user. 
 
